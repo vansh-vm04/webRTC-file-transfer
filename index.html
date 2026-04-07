@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h2>WebRTC File Transfer 🚀</h2>
+
+  <p><b>Role:</b></p>
+  <button onclick="setRole('sender')">Sender (Laptop)</button>
+  <button onclick="setRole('receiver')">Receiver (Phone)</button>
+
+  <br /><br />
+
+  <button onclick="testConnection()">Test Connection (No Send)</button>
+
+  <br /><br />
+
+  <input type="file" id="fileInput" />
+  <button onclick="sendFile()">Send File</button>
+
+  <pre id="status"></pre>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+  
+</body>
+</html>
